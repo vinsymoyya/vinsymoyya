@@ -66,7 +66,7 @@ An open benchmark of reconstruction errors and independent Fourier audits, with 
 
 A toolkit for bounded linear inverse problems: conflicting admissible source fields, checked bounds on a requested quantity, and measurement selection. An independent checker uses exact rational arithmetic. The measured-acquisition study retains model-transfer failures alongside the certificates.
 
-[Methods](https://github.com/vinsymoyya/inverse-witness/blob/main/paper/METHODS.md) · [Acquisition study](https://github.com/vinsymoyya/inverse-witness/blob/main/paper/ACQUISITION_STUDY.md) · [Try the toolkit](https://github.com/vinsymoyya/inverse-witness#run-the-example)
+[Methods](https://github.com/vinsymoyya/inverse-witness/blob/codex/research-release/paper/METHODS.md) · [Acquisition study](https://github.com/vinsymoyya/inverse-witness/blob/codex/research-release/paper/ACQUISITION_STUDY.md) · [Try the toolkit](https://github.com/vinsymoyya/inverse-witness#run-the-example)
 
 ### [PA Recon Lab](https://github.com/vinsymoyya/pa-recon-lab)
 **How does reconstruction behave when acquisition conditions change?**
