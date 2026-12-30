@@ -2,91 +2,79 @@
 
 # Vinsy Moyya
 
-**AI/ML Engineer · LLM Evaluation & Terminal Benchmarking · Agentic AI · Scientific ML**
+**AI/ML engineer · Agent evaluation · Scientific machine learning**
 
-I build AI workflows, investigate model failures, and contribute fixes to the tools behind them. My work connects hands-on engineering with reproducible evaluation: clear assumptions, useful edge cases, and evidence another person can inspect.
+I build tools that check an AI system’s work. In [Document Groundwork](https://github.com/vinsymoyya/document-groundwork-rag), that means finding the exact quotation behind an answer. In [RecommissionBench](https://github.com/vinsymoyya/recommission-bench), it means running an agent’s repair against incidents it hasn’t seen.
+
+I work on LLM evaluation at **Handshake AI** and hold **Platinum** recognition in the Handshake AI Fellowship. I’m based in India and open to AI/ML engineering roles and research collaborations.
 
 [Portfolio](https://vinsy-moyya.vinsyoffice.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/vinsy-m-77677323a/) · [Kaggle](https://www.kaggle.com/vinsymoyya) · [ORCID](https://orcid.org/0009-0003-0042-3556)
 
-## What I work on
+## Featured projects
 
-- **LLM evaluation & benchmarking:** model accuracy, reasoning, difficult cases, and structured feedback. My experience includes Terminal-Bench 2 and 3 tasks.
-- **Agentic AI:** agent orchestration, retrieval-augmented generation, and practical automation with LangChain, CrewAI, and n8n.
-- **Open-source engineering:** reproducible bug reports, scoped fixes, and regression checks across AI systems, SDKs, data tools, and cloud infrastructure.
-- **Scientific ML:** reconstruction, inverse problems, measurement uncertainty, and the limits of model generalization.
+**[RecommissionBench](https://github.com/vinsymoyya/recommission-bench) · Engineering benchmarks for coding agents**
 
-## AI evaluation platforms
+I test whether an agent’s code still works when the inputs change. In the v2 pilot, Qwen3 8B passed the public spacecraft telemetry example but handled only **6 of 24** held-out cases correctly. I published the [results and failure analysis](https://github.com/vinsymoyya/recommission-bench/blob/main/v2/RESULTS.md) alongside a [Kaggle practice task](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-v2-repairs/1).
 
-My work at **Handshake AI** focuses on AI evaluation and LLM benchmarking. I hold **Platinum-tier recognition in the Handshake AI Fellowship**.
+**[Evidence Loop](https://github.com/vinsymoyya/evidence-loop-ple) · [Physical-Engineering’s Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam)**
 
-I'm active across the following AI evaluation platforms:
+I built this Kaggle competition agent to read project files, spreadsheet rows and drawing annotations. It uses GPT-OSS 120B to produce engineering deliverables. It inspects the generated files and reports what it could check, including geometry constraints in building models.
+
+**[Document Groundwork](https://github.com/vinsymoyya/document-groundwork-rag) · Local PDF question answering**
+
+I paired TF-IDF retrieval with a local model served by Ollama. The server verifies each quotation against its source page and declines to answer when it can’t verify the evidence. [See the interface](https://github.com/vinsymoyya/document-groundwork-rag/blob/main/demo.png) or inspect the [five recorded smoke tests](https://github.com/vinsymoyya/document-groundwork-rag/blob/main/evaluation.json).
+
+## Kaggle competitions
+
+| Competition | What I worked on |
+| --- | --- |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | Identifying which model wrote a response by combining predictions across related answers. |
+| [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) | Predicting when to act from a sequence of game frames. |
+| [NeurIPS Smart Buildings](https://www.kaggle.com/competitions/neurips-2026-smart-buildings) | Adapting HVAC control to occupancy and seasonal changes. |
+| [Google Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | Testing circuit transformations for correctness and resource cost. |
+| [Santa 2026](https://www.kaggle.com/competitions/santa-2026) · [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares) | Adapting community solutions and independently checking instruction sequences and geometric packings. |
+| [QuanLLM](https://www.kaggle.com/competitions/meaworm-tech-quanllm-prompt-attack-detection-dec-2026) | Classifying ten types of prompt attacks. My submission scored **0.8587 macro F1** on the final private leaderboard. |
+
+## Merged open-source contributions
+
+- [Pydantic Settings](https://github.com/pydantic/pydantic-settings/pull/1158) now refreshes the cached Google Cloud project when an earlier settings source changes.
+- [LlamaIndex LiteParse](https://github.com/run-llama/liteparse/pull/586) can start parsing workers when the parent Node.js process runs code from standard input.
+- [Quantinuum’s pytket–Qiskit adapter](https://github.com/Quantinuum/pytket-qiskit/pull/559) preserves evolution time and qubit ordering when converting Pauli evolution gates.
+- [ZenML](https://github.com/zenml-io/zenml/pull/5401) shows deployment progress and tells developers where to find logs after a timeout.
+- [AWS SAM CLI](https://github.com/aws/aws-sam-cli/pull/9413) backs off and retries when AWS X-Ray throttles requests.
+
+<details>
+<summary>Browse my upstream pull requests by organization</summary>
+
+| Ecosystem | Organizations |
+| --- | --- |
+| Cloud & developer tools | [AWS](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Aaws) · [Pydantic](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Apydantic) · [Quix](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Aquixio) · [Google](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Agoogle) · [Tines](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Atines) |
+| AI systems & infrastructure | [LlamaIndex / run-llama](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Arun-llama) · [ElevenLabs](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Aelevenlabs) · [Qdrant](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Aqdrant) · [SurrealDB](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Asurrealdb) · [V7 Labs](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Av7labs) · [BentoML](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Abentoml) · [Baseten](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Abasetenlabs) · [ZenML](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Azenml-io) · [Doubleword](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Adoublewordai) |
+| Scientific & quantum software | [Quantinuum](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3AQuantinuum) |
+| Evaluation & observability | [Evidently AI](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Aevidentlyai) · [Cleanlab](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Acleanlab) · [Braintrust](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Avinsymoyya%20org%3Abraintrustdata) |
+
+[All upstream pull requests](https://github.com/search?type=pullrequests&q=author%3Avinsymoyya%20is%3Apr%20-user%3Avinsymoyya)
+
+</details>
+
+## Scientific ML and inverse problems
+
+- **[K-Sentinel](https://github.com/vinsymoyya/k-sentinel)** tests how often independent Fourier measurements expose errors in MRI reconstructions. The [exploratory M4Raw study](https://github.com/vinsymoyya/k-sentinel/blob/main/research/real-acquisition/REPORT.md) covers 180 acquisitions from 100 volunteers. Fine-tuning did not improve on the frozen CNN in the primary experiment.
+- **[Inverse Witness](https://github.com/vinsymoyya/inverse-witness)** finds different sources that fit the same measurements and selects the next sensor to reduce uncertainty. Its [hardware study](https://github.com/vinsymoyya/inverse-witness/blob/codex/research-release/paper/ACQUISITION_STUDY.md) documents where a model failed to transfer between recordings.
+- **[PA Recon Lab](https://github.com/vinsymoyya/pa-recon-lab)** compares PyTorch reconstruction models under detector noise and dropout. A separate [two-device study](https://github.com/vinsymoyya/pa-recon-lab/blob/main/docs/ACQUISITION_FAILURES.md) examines acquisition geometry and calibration on a physical phantom.
+
+## Skills and experience
+
+I design terminal tasks and graders, including work on **Terminal-Bench 2 and 3**. I use Python, PyTorch, NumPy, pandas and scikit-learn for experiments, and FastAPI, Docker, AWS and GCP for deployment. My agent workflows use LangChain, CrewAI, retrieval-augmented generation and n8n.
+
+I’ve taught agentic AI at Datavalley, worked on machine learning at Dyne and built Java and Spring Boot applications through TalentNet (Wipro). My toolkit also includes SQL and TypeScript. Outside ML, I built [Exam Arena](https://github.com/vinsymoyya/exam-arena), a browser app for timed practice across 20 Indian exam tracks.
+
+<details>
+<summary>AI evaluation platforms</summary>
 
 | | | | |
 | --- | --- | --- | --- |
 | **Toptal** | **Handshake AI** | **Alignerr** | **Crossing Hurdles** |
 | **Deccan Experts** | **AfterQuery Experts** | **Turing** | **Mercor** |
 
-My evaluation focus is on making model behavior easier to assess: explicit criteria, reproducible tasks, reasoning checks, and actionable failure analysis.
-
-## Open-source contributions
-
-I contribute across the following organizations and ecosystems. Each name links to my authored upstream pull requests.
-
-| Ecosystem | Organizations |
-| --- | --- |
-| Cloud & developer tools | [AWS](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Aaws) · [Pydantic](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Apydantic) · [Quix](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Aquixio) · [Google](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Agoogle) · [Tines](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Atines) |
-| AI systems & infrastructure | [LlamaIndex / run-llama](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Arun-llama) · [ElevenLabs](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Aelevenlabs) · [Qdrant](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Aqdrant) · [SurrealDB](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Asurrealdb) · [V7 Labs](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Av7labs) · [BentoML](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Abentoml) · [Baseten](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Abasetenlabs) · [ZenML](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Azenml-io) · [Doubleword](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Adoublewordai) |
-| Scientific & quantum software | [Quantinuum](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3AQuantinuum) |
-| Evaluation & observability | [Evidently AI](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Aevidentlyai) · [Cleanlab](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Acleanlab) · [Braintrust](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20org%3Abraintrustdata) |
-
-### Selected engineering contributions
-
-| Area | Example |
-| --- | --- |
-| Cloud tooling | [AWS Lambda Builders](https://github.com/aws/aws-lambda-builders/pull/954): validate uv exports while preserving lock options. |
-| Agent workflows | [LlamaIndex / llama-agents](https://github.com/run-llama/llama-agents/pull/863): bind waiter timeouts to the registration that created them. |
-| SDK behavior | [ElevenLabs Python](https://github.com/elevenlabs/elevenlabs-python/pull/927): respect custom HTTP client timeouts. |
-| Data handling | [Pydantic / aioaws](https://github.com/pydantic/aioaws/pull/64): escape object keys in S3 multi-object deletion XML. |
-| Evaluation | [Braintrust / AutoEvals](https://github.com/braintrustdata/autoevals/pull/267): preserve explicit `None` overrides in partial scorers. |
-| Go APIs | [Tines Go SDK](https://github.com/tines/go-sdk/pull/35): yield records before fetching the next page. |
-
-[Explore all upstream pull requests](https://github.com/pulls?q=is%3Apr%20author%3Avinsymoyya%20-user%3Avinsymoyya)
-
-## Research projects
-
-### [K-Sentinel](https://github.com/vinsymoyya/k-sentinel)
-**When can an MRI reconstruction fit its measurements and still contain an unsupported structure?**
-
-An open benchmark of reconstruction errors and independent Fourier audits, with synthetic controls, open CNN weights, reproducible experiments, and an exploratory real-MRI extension. The work documents failure cases and the limits of audit sensitivity.
-
-[Real-acquisition report](https://github.com/vinsymoyya/k-sentinel/blob/main/research/real-acquisition/REPORT.md) · [Validation catalogue](https://github.com/vinsymoyya/k-sentinel/blob/main/VALIDATION.md) · [Run the experiments](https://github.com/vinsymoyya/k-sentinel#try-the-synthetic-benchmark-on-a-cpu)
-
-### [Inverse Witness](https://github.com/vinsymoyya/inverse-witness)
-**What do the measurements leave ambiguous, and which measurement should come next?**
-
-A toolkit for bounded linear inverse problems: conflicting admissible source fields, checked bounds on a requested quantity, and measurement selection. An independent checker uses exact rational arithmetic. The measured-acquisition study retains model-transfer failures alongside the certificates.
-
-[Methods](https://github.com/vinsymoyya/inverse-witness/blob/codex/research-release/paper/METHODS.md) · [Acquisition study](https://github.com/vinsymoyya/inverse-witness/blob/codex/research-release/paper/ACQUISITION_STUDY.md) · [Try the toolkit](https://github.com/vinsymoyya/inverse-witness#run-the-example)
-
-### [PA Recon Lab](https://github.com/vinsymoyya/pa-recon-lab)
-**How does reconstruction behave when acquisition conditions change?**
-
-A PyTorch toolkit for photoacoustic reconstruction, acquisition stress tests, and uncertainty experiments. Includes a synthetic GPU pilot, public checkpoints, reproducible evaluation, and measured-phantom acquisition diagnostics that expose geometry and calibration mismatches.
-
-[Acquisition failure study](https://github.com/vinsymoyya/pa-recon-lab/blob/main/docs/ACQUISITION_FAILURES.md) · [Pilot report](https://github.com/vinsymoyya/pa-recon-lab/blob/main/paper/PILOT_REPORT.md) · [Run the toolkit](https://github.com/vinsymoyya/pa-recon-lab#quickstart)
-
-*These are exploratory research projects with unreviewed reports. Their results do not establish clinical validity or generalization across devices and acquisitions.*
-
-## Engineering toolkit
-
-| Focus | Tools |
-| --- | --- |
-| ML & evaluation | Python · PyTorch · NumPy · pandas · scikit-learn |
-| AI workflows | LangChain · CrewAI · RAG · FastAPI · n8n |
-| Software & infrastructure | SQL · Docker · AWS · GCP · Java · Spring Boot · TypeScript |
-
-My background includes AI evaluation at Handshake AI, agentic AI training at Datavalley, ML research at Dyne, and Java full-stack development through TalentNet (Wipro).
-
-**Based in India · Open to AI/ML engineering, LLM evaluation, and research collaborations.**
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/vinsy-m-77677323a/) · [Explore my portfolio](https://vinsy-moyya.vinsyoffice.chatgpt.site)
+</details>
