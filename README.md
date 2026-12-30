@@ -8,7 +8,7 @@ I build tools that check an AI system’s work. In [Document Groundwork](https:/
 
 I work on LLM evaluation at **Handshake AI** and hold **Platinum** recognition in the Handshake AI Fellowship. I’m based in India and open to AI/ML engineering roles and research collaborations.
 
-[Portfolio](https://vinsy-moyya.vinsyoffice.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/vinsy-m-77677323a/) · [Kaggle](https://www.kaggle.com/vinsymoyya) · [ORCID](https://orcid.org/0009-0003-0042-3556)
+[Portfolio](https://vinsymoyya.github.io/) · [LinkedIn](https://www.linkedin.com/in/vinsy-m-77677323a/) · [Kaggle](https://www.kaggle.com/vinsymoyya) · [ORCID](https://orcid.org/0009-0003-0042-3556)
 
 ## Featured projects
 
